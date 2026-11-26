@@ -1,0 +1,163 @@
+{
+    "project_name": "Chain Reaction",
+    "model_name": "Engineered Random Forest",
+    "dataset": "AI4I 2020 Predictive Maintenance",
+    "threshold": 0.4,
+    "n_estimators": 200,
+    "training_samples": 8000,
+    "testing_samples": 2000,
+    "input_features": [
+        "Type",
+        "Air temperature [K]",
+        "Process temperature [K]",
+        "Rotational speed [rpm]",
+        "Torque [Nm]",
+        "Tool wear [min]"
+    ],
+    "engineered_features": [
+        "Temperature Difference [K]",
+        "Mechanical Power [W]",
+        "Wear Torque Interaction"
+    ],
+    "test_results": {
+        "Accuracy": 0.9925,
+        "Precision": 0.9491525423728814,
+        "Recall": 0.8235294117647058,
+        "F1-score": 0.8818897637795275,
+        "Average Precision": 0.8671922169992179,
+        "ROC-AUC": 0.9667785592497868
+    },
+    "confusion_matrix": [
+        [
+            1929,
+            3
+        ],
+        [
+            12,
+            56
+        ]
+    ],
+    "maintenance_prioritization": [
+        {
+            "Inspection Budget (%)": 5.0,
+            "Inspections": 100,
+            "Failures Captured": 58,
+            "Failures Missed": 10,
+            "Capture Rate (%)": 85.29411764705883,
+            "Inspection Precision (%)": 57.99999999999999,
+            "Random Expected Failures": 3.4000000000000004,
+            "Lift": 17.058823529411764
+        },
+        {
+            "Inspection Budget (%)": 10.0,
+            "Inspections": 200,
+            "Failures Captured": 63,
+            "Failures Missed": 5,
+            "Capture Rate (%)": 92.64705882352942,
+            "Inspection Precision (%)": 31.5,
+            "Random Expected Failures": 6.800000000000001,
+            "Lift": 9.26470588235294
+        },
+        {
+            "Inspection Budget (%)": 20.0,
+            "Inspections": 400,
+            "Failures Captured": 65,
+            "Failures Missed": 3,
+            "Capture Rate (%)": 95.58823529411765,
+            "Inspection Precision (%)": 16.25,
+            "Random Expected Failures": 13.600000000000001,
+            "Lift": 4.779411764705882
+        }
+    ],
+    "feature_importance": [
+        {
+            "Feature": "Rotational speed [rpm]",
+            "Importance": 0.21577173515319328
+        },
+        {
+            "Feature": "Torque [Nm]",
+            "Importance": 0.183229978486236
+        },
+        {
+            "Feature": "Mechanical Power [W]",
+            "Importance": 0.1775052096303179
+        },
+        {
+            "Feature": "Tool wear [min]",
+            "Importance": 0.13460656762345152
+        },
+        {
+            "Feature": "Wear Torque Interaction",
+            "Importance": 0.11201224549676682
+        },
+        {
+            "Feature": "Temperature Difference [K]",
+            "Importance": 0.08474717726901089
+        },
+        {
+            "Feature": "Air temperature [K]",
+            "Importance": 0.0505441541660098
+        },
+        {
+            "Feature": "Process temperature [K]",
+            "Importance": 0.030518588760032127
+        },
+        {
+            "Feature": "Type_M",
+            "Importance": 0.0045949872625272266
+        },
+        {
+            "Feature": "Type_L",
+            "Importance": 0.004009362653048241
+        },
+        {
+            "Feature": "Type_H",
+            "Importance": 0.0024599934994063303
+        }
+    ],
+    "permutation_importance": [
+        {
+            "Feature": "Torque [Nm]",
+            "Mean Importance": 0.6497284405971524,
+            "Std": 0.02051182284086137
+        },
+        {
+            "Feature": "Rotational speed [rpm]",
+            "Mean Importance": 0.5370139387477055,
+            "Std": 0.01957537884951465
+        },
+        {
+            "Feature": "Air temperature [K]",
+            "Mean Importance": 0.4436552515999431,
+            "Std": 0.05263280953477395
+        },
+        {
+            "Feature": "Tool wear [min]",
+            "Mean Importance": 0.3188321137680235,
+            "Std": 0.0382316480842036
+        },
+        {
+            "Feature": "Process temperature [K]",
+            "Mean Importance": 0.20417617356376822,
+            "Std": 0.042148066127141476
+        },
+        {
+            "Feature": "Type",
+            "Mean Importance": 0.04579785652107611,
+            "Std": 0.019676999206733936
+        }
+    ],
+    "robustness_results": {
+        "Accuracy": 0.9945,
+        "Precision": 1.0,
+        "Recall": 0.717948717948718,
+        "F1-score": 0.835820895522388,
+        "Average Precision": 0.7691645551893219,
+        "ROC-AUC": 0.9410034127015259
+    },
+    "sklearn_version": "1.6.1",
+    "pandas_version": "2.2.3",
+    "numpy_version": "2.4.6",
+    "joblib_version": "1.6.0",
+    "python_version": "3.13.18"
+}
