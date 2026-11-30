@@ -69,6 +69,12 @@ The complete experimental workflow is available in the Jupyter notebook.
 
 The notebook includes data inspection, preprocessing, exploratory analysis, statistical testing, model training, evaluation, feature engineering and model export.
 
+## Final Project Report
+
+The complete academic project report includes the literature review, statistical analysis, methodology, experiments, results, limitations and application demonstration.
+
+[View Final Project Report (PDF)](docs/Chain_Reaction_EDS_Final.pdf)
+
 ## Methodology
 
 ### 1. Data Preprocessing
