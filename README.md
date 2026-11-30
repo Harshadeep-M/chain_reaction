@@ -272,6 +272,9 @@ Although accuracy remains high, the decrease in recall and average precision ind
 | assets/ | Experimental graphs and result tables |
 | .streamlit/ | Streamlit configuration |
 | README.md | Project documentation |
+| docs/ | Final academic project report |
+| notebooks/ai4i2020.csv | Original research dataset |
+| notebooks/requirements-research.txt | Research notebook dependencies |
 
 ## Running the Application Locally
 
@@ -305,14 +308,32 @@ Linux or macOS:
 
 ## Reproducing the Research Experiments
 
-1. Open the notebook in the notebooks directory using Jupyter or Google Colab.
-2. Download the AI4I dataset from the original UCI source.
-3. Make the file ai4i2020.csv available in the notebook's working directory.
-4. Install the required research libraries, including Matplotlib, Seaborn, SciPy and Statsmodels, in addition to the relevant application dependencies.
-5. Execute the notebook cells sequentially.
+The original dataset, research notebook and research dependencies are available in the notebooks directory.
+
+### Using Jupyter Notebook
+
+1. Clone the repository.
+2. Navigate to the notebooks directory.
+3. Install the research dependencies:
+
+   `python -m pip install -r requirements-research.txt`
+
+4. Launch the notebook:
+
+   `jupyter notebook Chain_Reaction.ipynb`
+
+5. Execute all notebook cells sequentially.
+
+### Using Google Colab
+
+1. [Open the research notebook](https://colab.research.google.com/drive/14tDY4nZJPrFPUtosZtuLTdP42N_61nx3?usp=sharing).
+2. Upload [ai4i2020.csv](notebooks/ai4i2020.csv) to the Colab working directory.
+3. Install any missing research dependencies.
+4. Execute all notebook cells sequentially.
 
 The notebook generates experimental results, visualizations, trained model files and model metadata.
 
+The original dataset is available from the [UCI Machine Learning Repository](https://archive.ics.uci.edu/dataset/601/ai4i).
 ## Project Demonstration Video
 
 The demonstration video link will be added before the final project submission.
